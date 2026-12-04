@@ -1,0 +1,16 @@
+{
+  "short_name": "Factory.io",
+  "name": "Factory.io | Componentes para PC",
+  "icons": [
+    {
+      "src": "factory-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#111827",
+  "background_color": "#f7f8fc"
+}

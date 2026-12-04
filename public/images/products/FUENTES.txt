@@ -1,0 +1,11 @@
+Imagenes ilustrativas descargadas de Unsplash para el catalogo de Factory.io.
+Se distribuyen localmente para que la tienda no dependa de Internet al mostrarlas.
+Licencia: https://unsplash.com/license
+
+gpu.jpg: https://images.unsplash.com/photo-1591488320449-011701bb6704
+cpu.jpg: https://images.unsplash.com/photo-1555617981-dac3880eac6e
+monitor.jpg: https://images.unsplash.com/photo-1527443224154-c4a3942d3acf
+ram.jpg: https://images.unsplash.com/photo-1542978709-19c95dc3bc7e
+ssd.jpg: https://images.unsplash.com/photo-1760623227551-2eae8f9cb675
+keyboard.jpg: https://images.unsplash.com/photo-1587829741301-dc798b83add3
+mouse.jpg: https://images.unsplash.com/photo-1605773527852-c546a8584ea3
